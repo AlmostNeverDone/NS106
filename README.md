@@ -69,16 +69,28 @@ The CA prepared here is later used to issue the Apache server certificate, estab
 
 [Environment]
 
-* Linux Debian 12 VM with VirtualBox nested VMs (帶有 VirtualBox 巢狀虛擬機的 Linux Debian 12 虛擬機)
-* UniSQ Student VM Portal (UniSQ 學生用 VM)
-* virtnet Topology 102, node1 (Ubuntu 12.04 with OpenSSL 1.0.1) (virtnet 拓撲 102 的 node1)
+* Linux Debian 12 VM with VirtualBox nested VMs<br/>
+帶有 VirtualBox 巢狀虛擬機的 Linux 虛擬機
+
+* UniSQ Student VM Portal<br/>
+UniSQ 學生用 VM
+
+* virtnet Topology 102, node1 (Ubuntu 12.04 with OpenSSL 1.0.1)<br/>
+virtnet 拓撲中的 node1
 
 [Tasks]
 
-* Generate the RSA Private Key for the CA (產生 CA 的 RSA 私鑰)
-* Create the Self-Signed CA Certificate (建立 CA 自簽憑證)
-* Set Up the OpenSSL CA Directory Structure (建立 OpenSSL CA 目錄結構)
-* Configure the Certificate Signing Policy (設定憑證簽署政策)
+* Generate the RSA Private Key for the CA<br/>
+產生 CA 的 RSA 私鑰
+
+* Create the Self-Signed CA Certificate<br/>
+建立 CA 自簽憑證
+
+* Set Up the OpenSSL CA Directory Structure<br/>
+建立 OpenSSL CA 目錄結構
+
+* Configure the Certificate Signing Policy<br/>
+設定憑證簽署政策
 
 <br/>
 
