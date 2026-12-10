@@ -100,28 +100,28 @@ virtnet 拓撲中的 node1
 
 <p align="center">
 <b>Task 1-1: Generate the RSA Private Key for the CA<br/> (產生 CA 的 RSA 私鑰)</b><br/>
-<img src="圖片網址" height="80%" width="80%" alt="Generate the RSA Private Key for the CA"/>
+<img src="https://i.imgur.com/KyBVhGu.jpeg" height="80%" width="80%" alt="Generate the RSA Private Key for the CA"/>
 <br />
 * Generated a 2048-bit RSA private key with public exponent 65537 as the CA signing key.<br/>
 產生公開指數為 65537 的 2048 位元 RSA 私鑰，作為 CA 的簽署金鑰<br/>
 <br />
 <br />
 <b>Task 1-2: Create the Self-Signed CA Certificate<br/> (建立 CA 自簽憑證)</b><br/>
-<img src="圖片網址" height="80%" width="80%" alt="Create the Self-Signed CA Certificate"/>
+<img src="https://i.imgur.com/Jy5x9Mg.jpeg" height="80%" width="80%" alt="Create the Self-Signed CA Certificate"/>
 <br />
 * Created a self-signed X.509 root certificate valid for 365 days, with the lab domain as its Common Name.<br/>
 建立有效期 365 天的自簽 X.509 根憑證，並以實驗網域作為通用名稱 (CN)<br/>
 <br />
 <br />
 <b>Task 2: Set Up the OpenSSL CA Directory Structure<br/> (建立 OpenSSL CA 目錄結構)</b><br/>
-<img src="圖片網址" height="80%" width="80%" alt="OpenSSL CA Directory Structure"/>
+<img src="https://i.imgur.com/8181e21.jpeg" height="80%" width="80%" alt="OpenSSL CA Directory Structure"/>
 <br />
 * Prepared the certificate database and serial file, and moved the CA private key into a dedicated private directory.<br/>
 建立憑證資料庫與序號檔，並將 CA 私鑰移入專用的 private 目錄<br/>
 <br />
 <br />
 <b>Task 3: Configure the Certificate Signing Policy<br/> (設定憑證簽署政策)</b><br/>
-<img src="圖片網址" height="80%" width="80%" alt="Configure the Certificate Signing Policy"/>
+<img src="https://i.imgur.com/2SOCXzE.jpeg" height="80%" width="80%" alt="Configure the Certificate Signing Policy"/>
 <br />
 * Required the country to match the CA and a Common Name to be supplied, while other identity fields are optional.<br/>
 要求國家欄位必須與 CA 相符、必須提供通用名稱，其餘身分欄位則為選填<br/>
